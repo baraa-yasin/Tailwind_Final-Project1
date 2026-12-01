@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ledgerly – Invoices that get paid on time</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+<header class="sticky top-0 z-30 border-b border-line bg-white/90 backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+    <a href="#top" class="text-lg font-extrabold tracking-tight">Ledgerly</a>
+    <nav aria-label="Main" class="hidden items-center gap-6 text-sm font-medium text-muted md:flex">
+      <a class="hover:text-brand-700" href="#features">Features</a>
+      <a class="hover:text-brand-700" href="#how">How it works</a>
+      <a class="hover:text-brand-700" href="#pricing">Pricing</a>
+      <a class="hover:text-brand-700" href="#faq">FAQ</a>
+      <a class="btn btn-primary" href="overview.html">Open dashboard</a>
+    </nav>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" class="btn btn-outline md:hidden">Menu</button>
+  </div>
+  <nav id="menu" aria-label="Mobile" class="hidden border-t border-line bg-white px-4 py-3 text-sm font-medium md:hidden">
+    <ul class="space-y-1">
+      <li><a class="block rounded-md px-3 py-2 hover:bg-brand-50" href="#features">Features</a></li>
+      <li><a class="block rounded-md px-3 py-2 hover:bg-brand-50" href="#how">How it works</a></li>
+      <li><a class="block rounded-md px-3 py-2 hover:bg-brand-50" href="#pricing">Pricing</a></li>
+      <li><a class="block rounded-md px-3 py-2 hover:bg-brand-50" href="#faq">FAQ</a></li>
+      <li><a class="btn btn-primary mt-2 w-full" href="overview.html">Open dashboard</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<!-- Hero -->
+<section class="bg-white">
+  <div class="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 lg:grid-cols-2 lg:py-24">
+    <div>
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">Send invoices that get paid on time.</h1>
+      <p class="mt-5 max-w-prose text-lg text-muted">Ledgerly tracks who owes you what, reminds them for you, and shows your cash flow in one place.</p>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <a href="#pricing" class="btn btn-primary px-6 py-3">Start free trial</a>
+        <a href="overview.html" class="btn btn-outline px-6 py-3">See the dashboard</a>
+      </div>
+      <p class="mt-8 text-sm text-muted">Trusted by 4,200 freelancers and small studios.</p>
+    </div>
+    <div class="mx-auto w-full max-w-md rounded-2xl border border-line bg-canvas p-6 shadow-xl" aria-hidden="true">
+      <div class="flex items-center justify-between"><div><p class="text-sm text-muted">Invoice #1042</p><p class="text-xl font-bold">Studio Nour</p></div><span class="badge bg-brand-50 text-brand-700">Paid</span></div>
+      <div class="mt-6 space-y-3 text-sm"><div class="flex justify-between"><span>Brand identity</span><b>$1,800</b></div><div class="flex justify-between"><span>Website design</span><b>$2,400</b></div><div class="flex justify-between border-t border-line pt-3 text-base font-bold"><span>Total</span><span>$4,200</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section id="features" class="mx-auto max-w-6xl px-4 py-16 lg:py-24" aria-labelledby="f-t">
+  <h2 id="f-t" class="text-3xl font-extrabold tracking-tight sm:text-4xl">Everything you need to get paid</h2>
+  <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <article class="card p-6"><h3 class="font-bold">Automatic reminders</h3><p class="mt-2 text-sm text-muted">Late clients get a polite nudge before you have to ask.</p></article>
+    <article class="card p-6"><h3 class="font-bold">Pay-by-link</h3><p class="mt-2 text-sm text-muted">Clients pay from the invoice email in two taps.</p></article>
+    <article class="card p-6"><h3 class="font-bold">Cash-flow reports</h3><p class="mt-2 text-sm text-muted">See what is paid, pending and overdue at a glance.</p></article>
+    <article class="card p-6"><h3 class="font-bold">Team roles</h3><p class="mt-2 text-sm text-muted">Give bookkeepers view-only access to your numbers.</p></article>
+    <article class="card p-6"><h3 class="font-bold">Tax-ready exports</h3><p class="mt-2 text-sm text-muted">Download a quarterly summary as CSV or PDF.</p></article>
+    <article class="card p-6"><h3 class="font-bold">Branded templates</h3><p class="mt-2 text-sm text-muted">Add your logo and colors to every invoice.</p></article>
+  </div>
+</section>
+
+<!-- Workflow -->
+<section id="how" class="bg-white" aria-labelledby="h-t">
+  <div class="mx-auto max-w-6xl px-4 py-16 lg:py-24">
+    <h2 id="h-t" class="text-3xl font-extrabold tracking-tight sm:text-4xl">From draft to paid in three steps</h2>
+    <ol class="mt-10 grid gap-6 md:grid-cols-3">
+      <li class="card p-6"><span class="badge bg-brand-600 text-white">Step 1</span><h3 class="mt-3 font-bold">Create the invoice</h3><p class="mt-2 text-sm text-muted">Pick a template and add line items.</p></li>
+      <li class="card p-6"><span class="badge bg-brand-600 text-white">Step 2</span><h3 class="mt-3 font-bold">Send it</h3><p class="mt-2 text-sm text-muted">Email it with a payment link attached.</p></li>
+      <li class="card p-6"><span class="badge bg-brand-600 text-white">Step 3</span><h3 class="mt-3 font-bold">Get paid</h3><p class="mt-2 text-sm text-muted">We track it and remind clients for you.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing" class="mx-auto max-w-6xl px-4 py-16 lg:py-24" aria-labelledby="p-t">
+  <h2 id="p-t" class="text-3xl font-extrabold tracking-tight sm:text-4xl">Pick a plan that fits your workload</h2>
+  <div class="mt-12 grid gap-6 md:grid-cols-3">
+    <article class="card flex flex-col p-8"><h3 class="text-lg font-bold">Solo</h3><p class="mt-4 text-4xl font-extrabold">$9<span class="text-base font-medium text-muted">/month</span></p><ul class="mt-6 flex-1 space-y-2 text-sm"><li>✓ 20 invoices per month</li><li>✓ Email reminders</li></ul><a href="overview.html" class="btn btn-outline mt-8">Choose Solo</a></article>
+    <article class="card relative flex flex-col border-2 border-brand-600 p-8 shadow-xl md:-my-4 md:py-12"><span class="badge absolute -top-3 left-8 bg-accent text-ink">Recommended</span><h3 class="text-lg font-bold">Studio</h3><p class="mt-4 text-4xl font-extrabold">$29<span class="text-base font-medium text-muted">/month</span></p><ul class="mt-6 flex-1 space-y-2 text-sm"><li>✓ Unlimited invoices</li><li>✓ 5 team members</li><li>✓ Cash-flow reports</li></ul><a href="overview.html" class="btn btn-primary mt-8">Choose Studio</a></article>
+    <article class="card flex flex-col p-8"><h3 class="text-lg font-bold">Agency</h3><p class="mt-4 text-4xl font-extrabold">$79<span class="text-base font-medium text-muted">/month</span></p><ul class="mt-6 flex-1 space-y-2 text-sm"><li>✓ 25 team members</li><li>✓ Custom roles</li><li>✓ Priority support</li></ul><a href="overview.html" class="btn btn-outline mt-8">Choose Agency</a></article>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="bg-white" aria-labelledby="t-t">
+  <div class="mx-auto max-w-6xl px-4 py-16 lg:py-24">
+    <h2 id="t-t" class="text-3xl font-extrabold tracking-tight sm:text-4xl">What customers say</h2>
+    <div class="mt-10 grid gap-6 md:grid-cols-3">
+      <figure class="card p-6"><blockquote class="text-sm">I stopped chasing payments. Ledgerly does it politely for me.</blockquote><figcaption class="mt-4 text-sm font-semibold">Nour, brand designer</figcaption></figure>
+      <figure class="card p-6"><blockquote class="text-sm">Our overdue balance dropped by half in two months.</blockquote><figcaption class="mt-4 text-sm font-semibold">Samer, studio owner</figcaption></figure>
+      <figure class="card p-6"><blockquote class="text-sm">Quarter-end used to take a day. Now it takes ten minutes.</blockquote><figcaption class="mt-4 text-sm font-semibold">Layla, bookkeeper</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="mx-auto max-w-3xl px-4 py-16 lg:py-24" aria-labelledby="q-t">
+  <h2 id="q-t" class="text-3xl font-extrabold tracking-tight sm:text-4xl">Questions</h2>
+  <div class="mt-8 space-y-3">
+    <details class="card group p-5"><summary class="cursor-pointer font-semibold">Is there a free trial?</summary><p class="mt-3 text-sm text-muted">Yes. Every plan includes 14 days free, no card needed.</p></details>
+    <details class="card group p-5"><summary class="cursor-pointer font-semibold">Can I change plans later?</summary><p class="mt-3 text-sm text-muted">You can upgrade or downgrade from Settings at any time.</p></details>
+    <details class="card group p-5"><summary class="cursor-pointer font-semibold">Can I export my data?</summary><p class="mt-3 text-sm text-muted">Yes. Download invoices and reports as CSV or PDF.</p></details>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="mx-auto max-w-6xl px-4 pb-16 lg:pb-24">
+  <div class="rounded-2xl bg-ink px-6 py-14 text-center text-white">
+    <h2 class="text-3xl font-extrabold sm:text-4xl">Ready to get paid faster?</h2>
+    <p class="mx-auto mt-3 max-w-prose text-white/70">Start your 14-day free trial today.</p>
+    <a href="overview.html" class="btn btn-primary mt-8 bg-accent px-6 py-3 text-ink hover:bg-amber-400">Start free trial</a>
+  </div>
+</section>
+</main>
+<footer class="border-t border-line bg-white py-8 text-center text-sm text-muted">© 2026 Ledgerly. Demo project for the Tailwind CSS workbook.</footer>
+</body>
+</html>

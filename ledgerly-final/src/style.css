@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #10231f;
+  --color-muted: #55645f;
+  --color-line: #dbe3e0;
+  --color-canvas: #f3f6f5;
+  --color-brand-50: #e6f4f1;
+  --color-brand-600: #0f766e;
+  --color-brand-700: #0b5f58;
+  --color-accent: #f59e0b;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-canvas text-ink font-sans antialiased; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-brand-600; }
+}
+
+/* Repeated patterns, kept small and consistent across landing + dashboard */
+@layer components {
+  .btn { @apply inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-brand-600 text-white hover:bg-brand-700; }
+  .btn-outline { @apply border border-line bg-white hover:border-brand-600 hover:text-brand-700; }
+  .card { @apply rounded-xl border border-line bg-white; }
+  .field { @apply mt-1 w-full rounded-lg border border-line bg-white px-3 py-2 text-sm aria-[invalid=true]:border-red-600; }
+  .badge { @apply rounded-full px-2.5 py-1 text-xs font-semibold; }
+}

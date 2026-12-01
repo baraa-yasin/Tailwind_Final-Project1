@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customers – Ledgerly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="module" src="/src/page.js"></script>
+</head>
+<body data-page="customers">
+<main id="content">
+<div class="card">
+  <div class="flex flex-col gap-3 border-b border-line p-5 sm:flex-row sm:items-center sm:justify-between">
+    <h2 class="font-bold">All customers</h2>
+    <label class="sm:w-64"><span class="sr-only">Search customers</span><input id="search" type="search" placeholder="Search by name or email" class="field mt-0" /></label>
+  </div>
+  <div id="customers"></div>
+</div>
+</main>
+</body>
+</html>

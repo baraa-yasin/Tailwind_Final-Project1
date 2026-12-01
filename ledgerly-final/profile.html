@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile – Ledgerly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="module" src="/src/page.js"></script>
+</head>
+<body data-page="profile">
+<main id="content">
+<form id="profile-form" class="card max-w-xl space-y-4 p-5" novalidate>
+  <h2 class="font-bold">Your profile</h2>
+  <label class="block text-sm font-medium">Full name<input class="field" value="Nour Haddad" /></label>
+  <label class="block text-sm font-medium">Email<input id="email" type="email" class="field" value="nour@studio" aria-describedby="email-err" /></label>
+  <p id="email-err" class="hidden text-sm text-red-700">Enter a valid email address, like name@example.com.</p>
+  <p id="saved" class="hidden text-sm text-brand-700">Changes saved.</p>
+  <button class="btn btn-primary">Save changes</button>
+</form>
+</main>
+</body>
+</html>
